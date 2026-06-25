@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mikkelsrud – Kontakt</title>
+<meta name="description" content="Ta kontakt med Mikkelsrud." />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#hovedinnhold">Hopp til hovedinnhold</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">
+      Mikkelsrud
+      <span class="subtitle">En opplevelse for hele familien</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="hovednavigasjon">
+      Meny
+    </button>
+    <nav id="hovednavigasjon" aria-label="Hovedmeny">
+      <ul class="main-nav">
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="attraksjoner.html">Attraksjoner</a></li>
+        <li><a href="apningstider-priser.html">Åpningstider og priser</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="header-phone" href="tel:+4700000000">📞 00 00 00 00</a>
+  </div>
+</header>
+
+<main id="hovedinnhold">
+  <section>
+    <div class="container">
+      <div class="section-heading">
+        <h1>Kontakt oss</h1>
+        <p>Vi svarer gjerne på spørsmål om besøket ditt.</p>
+      </div>
+
+      <div class="contact-grid">
+        <iframe class="map-frame" title="Kart over Mikkelsrud" loading="lazy"
+          src="https://maps.google.com/maps?q=Norge&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+        <div>
+          <h2>Besøksadresse</h2>
+          <address>
+            Mikkelsrudveien 1<br />
+            0000 Stedsnavn
+          </address>
+
+          <h2 style="margin-top:24px;">Kontaktinformasjon</h2>
+          <ul class="contact-list">
+            <li>📞 <a href="tel:+4700000000">00 00 00 00</a></li>
+            <li>✉️ <a href="mailto:post@mikkelsrud.no">post@mikkelsrud.no</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Send oss en melding</h2>
+        <p>Fyll ut formen under, og vi tar kontakt så snart vi kan.</p>
+      </div>
+
+      <form class="info-box" style="max-width:640px; margin-inline:auto; display:flex; flex-direction:column; gap:16px;">
+        <div>
+          <label for="navn" style="display:block; font-weight:600; margin-bottom:6px;">Navn</label>
+          <input id="navn" name="navn" type="text" required
+            style="width:100%; padding:14px; font-size:1.05rem; border:1px solid var(--color-border); border-radius:8px;" />
+        </div>
+        <div>
+          <label for="epost" style="display:block; font-weight:600; margin-bottom:6px;">E-post</label>
+          <input id="epost" name="epost" type="email" required
+            style="width:100%; padding:14px; font-size:1.05rem; border:1px solid var(--color-border); border-radius:8px;" />
+        </div>
+        <div>
+          <label for="melding" style="display:block; font-weight:600; margin-bottom:6px;">Melding</label>
+          <textarea id="melding" name="melding" rows="5" required
+            style="width:100%; padding:14px; font-size:1.05rem; border:1px solid var(--color-border); border-radius:8px;"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit" style="align-self:flex-start;">Send melding</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h3 style="color:#fff;">Mikkelsrud</h3>
+      <p style="color:#cfd8c6;">En opplevelse for hele familien.</p>
+    </div>
+    <div>
+      <h3 style="color:#fff;">Kontakt</h3>
+      <p><a href="tel:+4700000000">00 00 00 00</a></p>
+      <p><a href="mailto:post@mikkelsrud.no">post@mikkelsrud.no</a></p>
+    </div>
+    <div>
+      <h3 style="color:#fff;">Snarveier</h3>
+      <p><a href="apningstider-priser.html">Åpningstider og priser</a></p>
+      <p><a href="kontakt.html">Kontakt oss</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    &copy; 2026 Mikkelsrud. Alle rettigheter forbeholdt.
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
